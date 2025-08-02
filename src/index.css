@@ -1,0 +1,310 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar {
+    width: 0;
+}
+
+
+body {
+    font-family: Inter, sans-serif !important;
+
+}
+
+.banner-img {
+    animation: img 1s ease-in .5s;
+    transition: opacity .3s;
+    transition: transform .3s;
+}
+
+.heading {
+    animation: img 1s ease-in .5s;
+    transition: opacity .3s;
+    transition: transform .3s;
+}
+
+
+@keyframes img {
+    to {
+        opacity: 1;
+    }
+
+    from {
+        opacity: 0;
+    }
+}
+
+.banner-img:hover {
+    transform: scale(1.1);
+}
+
+.heading:hover {
+    transform: scale(1.1);
+}
+
+.card:hover {
+    transform: translateY(-40px);
+    box-shadow: 5px 10px 20px rgb(88, 87, 87);
+}
+
+.image-hover:hover {
+    transform: translateY(-10px);
+
+}
+
+.input-hover:hover {
+    transform: translateY(-10px);
+    transform: scale(1.1);
+}
+
+.logo:hover {
+    transform: translateY(-10px);
+    transform: scale(1.1);
+}
+
+.card {
+    animation: img 1s ease-in .5s;
+    transition: opacity .3s;
+    transition: transform .3s;
+}
+
+
+.image-hover {
+    animation: img 1s ease-in .5s;
+    transition: opacity .3s;
+    transition: transform .3s;
+}
+
+.input-hover {
+    animation: img 1s ease-in .5s;
+    transition: opacity .3s;
+    transition: transform .3s;
+}
+
+
+.company p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    transition: font-weight .3s;
+    font-weight: bold;
+}
+
+.resources p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    transition: font-weight .3s;
+    font-weight: bold;
+}
+
+.about p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    transition: font-weight .3s;
+    font-weight: bold;
+}
+
+
+.logo {
+    cursor: pointer;
+    animation: img 1s ease-in .5s;
+    transition: opacity .3s;
+    transition: transform .3s;
+}
+
+
+.navbar-nav{
+text-align: center !important;
+}
+.navbar-toggler-icon{
+    border: none !important;
+}
+
+
+@media (min-width:320.99px) and (max-width:400.99px) {
+    .heading .header-text {
+        font-size: 30px !important;
+        padding: 0 !important;
+    }
+
+    .heading {
+        text-align: center;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .hero-row{
+        padding: 45px 0 !important;
+    }
+    .para{
+        white-space: wrap;
+        font-size: 14px;
+        text-align: center;
+        line-break:normal ;
+      width: auto;
+      padding: 0 10px;
+      padding-bottom: 10px;
+    }
+    .card{
+        width: auto;
+    }
+    .banner-img:hover {
+        transform: scale(1);
+    }
+    
+    .heading:hover {
+        transform: scale(1);
+    }
+  
+   
+     .input-box{
+        width: 100% !important;
+        padding: 0 12px;
+     }
+     .footer-box{
+        width: 100% !important;
+        justify-content: center;
+       
+     }
+     .footer-header{
+        gap: 10px !important; 
+
+     }
+     .re-text{
+        padding-right: 60px ;
+     }
+     .footer-all{
+        justify-content: center;
+    width: 100% !important;
+     }
+
+     .text-box{
+        margin-left: 14px;
+        padding-right: 0;
+     }
+     .resources{
+        margin-right: 0px;
+     }
+     .company{
+        margin-right: 0;
+     }
+     .footer{
+        padding: 50px 0;
+     }
+     .logo{
+      width: 100px;
+      padding-bottom: 30px;
+     
+     }
+     .li{
+        margin-bottom: 20px;
+     }
+
+     
+
+}
+
+@media (min-width:400.99px) and (max-width:575.99px) {
+    .heading .header-text {
+        font-size: 30px !important;
+        padding: 0 !important;
+    }
+
+    .heading {
+        text-align: center;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .hero-row{
+        padding: 45px 0 !important;
+    }
+    .para{
+        white-space: wrap;
+        font-size: 14px;
+        text-align: center;
+        line-break:normal ;
+      width: auto;
+      padding: 0 10px;
+      padding-bottom: 10px;
+    }
+    .card{
+        width: auto;
+    }
+    .banner-img:hover {
+        transform: scale(1);
+    }
+    
+    .heading:hover {
+        transform: scale(1);
+    }
+  
+   
+     .input-box{
+        width: 100% !important;
+        padding: 0 12px;
+     }
+     .footer-box{
+        width: 100% !important;
+        justify-content: center;
+       
+     }
+     .footer-header{
+        gap: 15px !important; 
+  
+
+     }
+     .re-text{
+        padding-right: 92px ;
+     }
+     .footer-all{
+        justify-content: center;
+    width: 100% !important;
+     }
+
+     .text-box{
+        margin-left: 14px;
+        padding-right: 0;
+     }
+     .resources{
+        margin-right: 0px;
+        width: 180px;
+     }
+     .company{
+        margin-right: 0px;
+        width: 90px;
+     }
+     .com-text{
+        margin-right: 45px;
+     }
+     .footer{
+        padding: 50px 0;
+     }
+     .logo{
+      width: 100px;
+      padding-bottom: 30px;
+     
+     }
+     .all-info{
+        gap: 20px;
+     }
+     .li{
+        margin-bottom: 20px;
+     }
+
+}
+
+
+
+
+
+
+
+
+
+
+@media (min-width:1200.99px) {
+    .heading .header-text {
+        font-size: 56px !important;
+    }
+}
